@@ -1,0 +1,125 @@
+%-----------------------------------------------------------------------------------------------------------------------------------------------%
+%   Hybrid SDE + ML + Backend Resume (FAANG + ATS Optimized)
+%-----------------------------------------------------------------------------------------------------------------------------------------------%
+\documentclass[a4paper,9pt]{article}
+
+%----------------------------------------------------------------------------------------
+%   PACKAGES & CONFIG
+%----------------------------------------------------------------------------------------
+\usepackage{url}
+\usepackage{parskip}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{multicol}
+\usepackage{multirow}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage[scale=0.90, top=0.20in, bottom=0.20in]{geometry}
+\usepackage{fontawesome5}
+\usepackage[unicode]{hyperref}
+
+\definecolor{linkcolour}{rgb}{0,0.2,0.6}
+\hypersetup{
+  colorlinks=true,
+  urlcolor=linkcolour,
+  linkcolor=linkcolour
+}
+
+% Section formatting
+\titleformat{\section}{\large\bfseries\scshape\raggedright}{}{0em}{}[\titlerule]
+\titlespacing{\section}{0pt}{3pt}{2pt}
+
+% Custom job environment (compact)
+\newenvironment{joblong}[2]
+{
+  \begin{tabularx}{\linewidth}{@{}l X r@{}}
+    \textbf{#1} & & \textbf{• #2} \\
+  \end{tabularx}
+  \vspace{-6pt}
+  \begin{itemize}[leftmargin=0.9em, itemsep=1pt, topsep=1pt]
+}
+{\end{itemize}}
+
+%----------------------------------------------------------------------------------------
+%   DOCUMENT
+%----------------------------------------------------------------------------------------
+\begin{document}
+\pagestyle{empty}
+
+%----------------------------------------------------------------------------------------
+%   HEADER
+%----------------------------------------------------------------------------------------
+\begin{center}
+    {\LARGE \textbf{Ashish Varshney}} \\[-2pt]
+    \href{https://github.com/ashish6329}{\faGithub\ ashish6329} \ $|$ \
+    \href{https://linkedin.com/in/ashishvarshney23}{\faLinkedin\ ashishvarshney23} \ $|$ \
+    \href{mailto:ashishvarshney.ai@outlook.com}{\faEnvelope\ ashishvarshney.ai@outlook.com} \ $|$ \
+    \href{tel:+918439683332}{\faMobile\ +91~8439683332}
+\end{center}
+
+%----------------------------------------------------------------------------------------
+%   SUMMARY
+%----------------------------------------------------------------------------------------
+\section{Summary}
+Backend Software Engineer (M.Tech, IIT Roorkee) with 2.5+ years of experience in Python backend development, API design, automation, data pipelines, CI/CD Workflows and observability. Proficient in ML-based anomaly detection, NLP-driven log analysis, and MLOps pipelines, with strong ML/DL fundamentals from academic and production work.
+
+%----------------------------------------------------------------------------------------
+%   EXPERIENCE
+%----------------------------------------------------------------------------------------
+\section{Experience}
+
+\begin{joblong}{HCLSoftware (BigFix), Noida}{Software Engineer (Backend) • Sep 2024 -- Present}
+\item Engineered an NLP-powered log intelligence system for auto-detecting failures, clustering errors, and recommending real-time fixes, cutting debugging time by 60\%.
+\item Orchestrated a Python--Jenkins--n8n CI/CD pipeline automating cross-OS testing, site releases, version notifications, and documentation updates, cutting manual release effort by 40--50\%.
+\item Developed an ML-powered CVE validation and scoring framework enabling auto-classification, release-date extraction, and high-severity CVE alerts, accelerating patch turnaround time.
+\item Automated configuration and script generation for RedHat, MariaDB, MongoDB, SQL, Apache, Oracle, and IBM systems, enabling auto-generation of BigFix fixlets and minimizing manual effort by 60\%.
+\end{joblong}
+
+\begin{joblong}{HCLSoftware (Telco Observability), Noida}{Software Engineer (Backend) • Jul 2023 -- Aug 2024}
+\item Designed an ML-driven anomaly detection and failure prediction system for multivariate time-series metrics across VMs, servers, and networks, cutting RCA time by 40--60\%.
+\item Re-architected data pipelines by migrating Pub/Sub Lite workloads to Kafka + NiFi, boosting throughput and enabling cost-efficient on-premise deployment.
+\item Delivered high-frequency OpenNMS telemetry collectors and scalable REST monitoring services to power low-latency KPI dashboards.
+\item Implemented MLOps pipelines with MLflow for automated training and hyperparameter tuning, deploying models via BentoML to accelerate rollout speed and improve accuracy.
+\end{joblong}
+
+
+%----------------------------------------------------------------------------------------
+%   EDUCATION
+%----------------------------------------------------------------------------------------
+\section{Education}
+
+\begin{tabularx}{\linewidth}{@{}X r@{}}
+\textbf{M.Tech in Artificial Intelligence}, IIT Roorkee & 2021--2023 \\
+CGPA: 8.14/10 \\[4pt]
+\textbf{B.Tech in Computer Science}, ZHCET, AMU & 2016--2020 \\
+CGPA: 7.64/10 \\
+\end{tabularx}
+
+%----------------------------------------------------------------------------------------
+%   PROJECTS
+%----------------------------------------------------------------------------------------
+\section{Projects}
+
+\textbf{Deep-learning Breast Cancer Detection}, IIT Roorkee \hfill Aug 2021 -- Nov 2021  
+\begin{itemize}[leftmargin=0.9em, itemsep=1pt]
+    \item Built a deep-learning breast cancer detection system using infrared thermography and \textbf{DenseNet121} with transfer learning.
+    \item Implemented \textbf{Grad-CAM} for explainable AI and achieved improved accuracy, precision, sensitivity, specificity, and recall over baseline models.
+\end{itemize}
+
+\textbf{Laptop Price Prediction \& Sentiment Analysis}, IIT Roorkee \hfill Aug 2021 -- Nov 2021 \begin{itemize}[leftmargin=0.9em, itemsep=1pt] \item Developed an end-to-end ML system for e-commerce price prediction and sentiment-based product recommendations using Flipkart data; implemented web scraping, feature engineering, model benchmarking, and evaluation, achieving a \textbf{15\% reduction} in prediction error. \end{itemize}
+
+%----------------------------------------------------------------------------------------
+%   SKILLS
+%----------------------------------------------------------------------------------------
+\section{Skills}
+\textbf{Languages:} Python (Primary), C++, C \\
+\textbf{Backend:} FastAPI, Flask, RESTful APIs, Automation \\
+\textbf{Data \& Analysis:} Pandas, NumPy, Matplotlib, Seaborn \\
+\textbf{Pipelines \& Streaming:} Kafka, NiFi, Streaming Systems \\
+\textbf{MLOps \& Automation:} MLflow, BentoML, CI/CD(Jenkins and Git), n8n, Cron \\
+\textbf{Machine Learning:} Classical ML, Feature Engineering, Model Evaluation \\
+\textbf{Deep Learning:} Neural Networks, Transformers, Transfer Learning \\
+\textbf{NLP:} Embeddings, Tokenization, Classification, Prompt Engineering \\
+\textbf{Databases:} MySQL \\
+
+\end{document}
